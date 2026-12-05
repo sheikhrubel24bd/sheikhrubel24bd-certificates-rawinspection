@@ -59,9 +59,14 @@
  .result-field strong,.result-field span{font-size:15px;line-height:1.55}
 }
 
-/* Match the condensed display typography used for the name in the RAW result. */
+/* Match the narrow, squared display lettering in the original RAW result. */
 .result-card h2{
-  font-family:"Rajdhani",sans-serif;
-  font-weight:700;
-  letter-spacing:.2px;
+  font-family:"Teko",sans-serif;
+  font-weight:600;
+  font-size:34px;
+  line-height:1.15;
+  letter-spacing:.15px;
+}
+@media(max-width:520px){
+  .result-card h2{font-size:31px;line-height:1.15}
 }
