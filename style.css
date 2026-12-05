@@ -22,3 +22,9 @@
 
 /* Display the original logo supplied by the user. */
 .logo img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center;}
+
+/* Use uploaded JPG logo with its natural wide aspect ratio. */
+.logo{width:300px;height:152px;display:flex;align-items:center;}
+.logo img{display:block;width:100%;height:auto;max-height:140px;object-fit:contain;object-position:left center;}
+@media(max-width:760px){.logo{width:280px;height:128px;}.logo img{max-height:128px;}}
+@media(max-width:500px){.logo{width:min(280px,calc(100vw - 125px));height:128px;}.logo img{max-height:128px;}}
