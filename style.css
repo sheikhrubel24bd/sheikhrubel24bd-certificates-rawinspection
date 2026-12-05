@@ -28,3 +28,7 @@
 .logo img{display:block;width:100%;height:auto;max-height:140px;object-fit:contain;object-position:left center;}
 @media(max-width:760px){.logo{width:280px;height:128px;}.logo img{max-height:128px;}}
 @media(max-width:500px){.logo{width:min(280px,calc(100vw - 125px));height:128px;}.logo img{max-height:128px;}}
+
+/* Orange dotted world-map banner inspired by the reference page. */
+.page-banner{background-color:#ff5a0a;background-image:url("assets/world-map-dots.svg");background-size:cover;background-position:center;background-repeat:no-repeat;}
+.page-banner:before{display:none;}
