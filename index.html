@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="RAW Inspection & Training — document verification portal.">
+  <title>Verification | RAW Inspection &amp; Training</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="RAW Inspection home">
+      <span class="brand-mark"><span>RAW</span><i></i></span>
+      <span class="brand-caption">INSPECTION <b>&amp; TRAINING</b></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#verification">Verification</a>
+      <a href="#about">About us</a>
+      <a href="#services">Our Services</a>
+      <a href="#contact">Contact us</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="verification">
+      <div class="hero-inner">
+        <p class="eyebrow">RAW INSPECTION &amp; TRAINING</p>
+        <h1>Verification</h1>
+        <p class="hero-copy">Verify the authenticity of certificates, stickers, checklists, IDs and training ID cards.</p>
+        <form class="verify-form" id="verifyForm">
+          <label for="recordType">Verification Type</label>
+          <div class="form-row">
+            <select id="recordType" name="type" aria-label="Verification type">
+              <option value="all">All verification types</option>
+              <option value="certificate">Certificate</option>
+              <option value="sticker">Sticker</option>
+              <option value="checklist">Checklist</option>
+              <option value="idtag">ID / Tag</option>
+              <option value="training">Training ID Card</option>
+            </select>
+            <input id="recordNumber" name="number" type="search" placeholder="Enter Certificate / Sticker / Checklist / ID Number" required autocomplete="off">
+            <button type="submit">Verify <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-note">Enter the unique number printed on your document.</p>
+          <div class="result" id="result" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="intro section-wrap">
+      <span class="section-kicker">DOCUMENT AUTHENTICATION</span>
+      <h2>Verify with confidence</h2>
+      <p>The verification form is designed for authenticating Certificates, Stickers, Checklists, IDs, and Training ID Cards. Enter the unique reference number to check the record available in the RAW Inspection verification register.</p>
+    </section>
+
+    <section class="verification-grid section-wrap" aria-label="Verification categories">
+      <article class="verify-card">
+        <div class="card-icon">▤</div><span class="card-no">01</span>
+        <h3>Certificate Number Verification</h3>
+        <p>Verify a certificate issued upon completion of training or inspection using its unique certificate number.</p>
+        <button class="quick-search" data-type="certificate">Verify certificate <span>→</span></button>
+      </article>
+      <article class="verify-card">
+        <div class="card-icon">▣</div><span class="card-no">02</span>
+        <h3>Sticker Number Verification</h3>
+        <p>Check the sticker reference attached to inspected equipment, items or premises.</p>
+        <button class="quick-search" data-type="sticker">Verify sticker <span>→</span></button>
+      </article>
+      <article class="verify-card">
+        <div class="card-icon">☷</div><span class="card-no">03</span>
+        <h3>Checklist Number Verification</h3>
+        <p>Look up a checklist number associated with an inspection report and its recorded details.</p>
+        <button class="quick-search" data-type="checklist">Verify checklist <span>→</span></button>
+      </article>
+      <article class="verify-card">
+        <div class="card-icon">⌗</div><span class="card-no">04</span>
+        <h3>ID/Tag Number Verification</h3>
+        <p>Check the ID or tag reference assigned to an inspected item or individual.</p>
+        <button class="quick-search" data-type="idtag">Verify ID / tag <span>→</span></button>
+      </article>
+      <article class="verify-card wide-card">
+        <div class="card-icon">▧</div><span class="card-no">05</span>
+        <h3>Training ID Card</h3>
+        <p>Validate training ID card details and confirm whether a matching record exists in the verification register.</p>
+        <button class="quick-search" data-type="training">Verify training ID <span>→</span></button>
+      </article>
+    </section>
+
+    <section class="trust-band">
+      <div class="section-wrap trust-inner"><div><span class="section-kicker">OUR COMMITMENT</span><h2>Authenticity. Trust. Confidence.</h2></div><p>Our verification process helps clients confirm document references and supports the integrity of inspection and training records.</p></div>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div><span class="section-kicker">ABOUT US</span><h2>RAW Inspection &amp; Training</h2></div>
+      <p>RAW Inspection &amp; Training is an industrial services and training company dedicated to providing comprehensive solutions for the diverse needs of the industrial sector in Saudi Arabia.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-grid section-wrap">
+      <div class="footer-brand"><a class="brand brand-light" href="#"><span class="brand-mark"><span>RAW</span><i></i></span><span class="brand-caption">INSPECTION <b>&amp; TRAINING</b></span></a><p>Inspection, testing and training services.</p></div>
+      <div id="services"><h3>Our Services</h3><a href="#services">Third Party Inspection</a><a href="#services">Non-Destructive Testing</a><a href="#services">Calibration Service</a><a href="#services">Material Testing Laboratory</a></div>
+      <div><h3>Other Pages</h3><a href="#about">About</a><a href="#contact">FAQs</a><a href="#services">Training Services</a><a href="#contact">Clients</a></div>
+      <div><h3>Contact us</h3><p>Registered Office:<br>7768 Yanbu Al Nakhel Road,<br>Al Jabriyah Dist,<br>Yanbu – 46428, Saudi Arabia</p><a href="mailto:info@rawinspection.com">info@rawinspection.com</a></div>
+    </div>
+    <div class="copyright">Copyright © 2024 RAW Inspection &amp; Training. All Rights Reserved</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
