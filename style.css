@@ -19,3 +19,6 @@
   .verification-content{width:calc(100% - 40px) !important;}
   .footer-inner{width:calc(100% - 40px) !important;}
 }
+
+/* Display the original logo supplied by the user. */
+.logo img{display:block;width:100%;height:100%;object-fit:contain;object-position:left center;}
