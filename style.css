@@ -58,3 +58,10 @@
  .result-grid{gap:26px 5px}
  .result-field strong,.result-field span{font-size:15px;line-height:1.55}
 }
+
+/* Match the condensed display typography used for the name in the RAW result. */
+.result-card h2{
+  font-family:"Rajdhani",sans-serif;
+  font-weight:700;
+  letter-spacing:.2px;
+}
